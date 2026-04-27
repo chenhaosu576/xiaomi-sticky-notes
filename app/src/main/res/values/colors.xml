@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- Copyright (c) 2010-2011, The MiCode Open Source Community (www.micode.net)
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+
+<resources>
+    <color name="user_query_highlight">#335b5b5b</color>
+    <color name="stylus_top_background">#c6bf8f</color>
+    <color name="stylus_text_primary">#31354a</color>
+    <color name="stylus_text_secondary">#767b90</color>
+    <color name="stylus_text_muted">#9096aa</color>
+    <color name="stylus_text_hint">#a3a7bb</color>
+    <color name="stylus_chip_default">#eef1f8</color>
+    <color name="stylus_chip_selected">#5468ab</color>
+    <color name="stylus_tool_rail">#f5f6fb</color>
+    <color name="stylus_tool_selected">#dce6ff</color>
+    <color name="stylus_tool_text_default">#7f869e</color>
+    <color name="stylus_tool_text_selected">#5670b6</color>
+    <color name="stylus_input_background">#fcfcfe</color>
+    <color name="stylus_input_stroke">#aeb2c8</color>
+    <color name="stylus_button_outline">#9ca4c2</color>
+    <color name="stylus_button_primary">#b7c6ff</color>
+    <color name="stylus_dot_blue">#5c90f2</color>
+    <color name="stylus_dot_red">#ff5c53</color>
+    <color name="stylus_dot_yellow">#f8c73b</color>
+    <color name="stylus_dot_green">#52b15d</color>
+</resources>
